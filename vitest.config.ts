@@ -13,6 +13,6 @@ export default defineConfig({
     },
   },
   test: {
-    include: ["tests/**/*.test.ts", "architectures/**/*.test.ts"],
+    include: ["tests/**/*.test.ts", "architectures/**/*.test.ts", "benchmarks/**/*.test.ts"],
   },
 });

@@ -1,0 +1,49 @@
+{
+  "task": "04-tax-exemption",
+  "architecture": "local",
+  "run": 1,
+  "agent": "codex",
+  "model": "gpt-5.4-mini",
+  "filesRead": null,
+  "uniqueFilesRead": null,
+  "filesModified": 6,
+  "inputTokens": 541002,
+  "cachedInputTokens": 504960,
+  "outputTokens": 9154,
+  "totalTokens": 550156,
+  "reasoningTokens": 3822,
+  "cacheWriteTokens": 0,
+  "estimatedContextTokens": null,
+  "changedCodeTokens": 599,
+  "linesAdded": 29,
+  "linesRemoved": 2,
+  "testsPassed": true,
+  "testsFailed": 0,
+  "firstAttemptSuccess": false,
+  "regressionCount": 0,
+  "durationMs": 174126,
+  "providerSessionId": "01a01481-1369-7372-86e5-42a1b40d062d",
+  "rawTelemetryPaths": [
+    "benchmarks/results/04-tax-exemption/local/run-01/raw/events.jsonl"
+  ],
+  "tokenTelemetrySource": "native-cli",
+  "totalTokensSource": "derived-from-reported-components",
+  "baselineCommit": "1095d43731f36f81e98172b27c9df45090dc0950",
+  "cliVersion": "codex-cli 0.147.0",
+  "autoApprove": true,
+  "agentExitCode": 0,
+  "testExitCode": 0,
+  "changedFiles": [
+    "architectures/local/src/customers/customer.ts",
+    "architectures/local/src/orders/order.ts",
+    "architectures/local/src/orders/order.validation.ts",
+    "architectures/local/test/orders.test.ts",
+    "contracts/src/index.ts",
+    "docs/architecture.md"
+  ],
+  "modulesModified": 5,
+  "scopeViolations": [
+    "contracts/src/index.ts",
+    "docs/architecture.md"
+  ]
+}

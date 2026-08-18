@@ -1,0 +1,46 @@
+{
+  "task": "04-tax-exemption",
+  "architecture": "clean",
+  "run": 3,
+  "agent": "copilot",
+  "model": "claude-haiku-4.5",
+  "filesRead": null,
+  "uniqueFilesRead": null,
+  "filesModified": 4,
+  "inputTokens": 669474,
+  "cachedInputTokens": 645041,
+  "outputTokens": 5583,
+  "totalTokens": 675057,
+  "reasoningTokens": 1541,
+  "cacheWriteTokens": null,
+  "estimatedContextTokens": null,
+  "changedCodeTokens": 128,
+  "linesAdded": 5,
+  "linesRemoved": 1,
+  "testsPassed": false,
+  "testsFailed": null,
+  "firstAttemptSuccess": false,
+  "regressionCount": null,
+  "durationMs": null,
+  "providerSessionId": "de299277-d607-489d-b2f2-de327d0284e2",
+  "rawTelemetryPaths": [
+    "benchmarks/results/04-tax-exemption/clean/run-03/raw/otel.jsonl"
+  ],
+  "tokenTelemetrySource": "native-cli",
+  "totalTokensSource": "derived-from-reported-components",
+  "baselineCommit": "1095d43731f36f81e98172b27c9df45090dc0950",
+  "cliVersion": "GitHub Copilot CLI 1.0.80.\nRun 'copilot update' to check for updates.",
+  "autoApprove": true,
+  "agentExitCode": null,
+  "testExitCode": null,
+  "changedFiles": [
+    "architectures/clean/src/domain/customer/customer.ts",
+    "architectures/clean/src/policies/tax-policy.ts",
+    "architectures/clean/test/policy.test.ts",
+    "contracts/src/index.ts"
+  ],
+  "modulesModified": 4,
+  "scopeViolations": [
+    "contracts/src/index.ts"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "executable": "agy",
+  "args": [
+    "-p",
+    "You are performing one isolated ContextBench benchmark run.\n\nImplement exactly the task specification below in architectures/clean. Preserve the existing public contract and behavioral equivalence. The shared behavioral suite is canonical. Do not edit the other architecture, shared behavioral tests, benchmark scripts, result files, or task specifications. Work independently with no follow-up prompt. Run the relevant test suite before you finish.\n\nTask specification:\n# Task 04 — Tax-exempt customers\n\nAdd support for tax-exempt customers. A tax-exempt customer pays no tax, while discount calculations remain unchanged. The exemption applies only to tax calculation and must not alter subtotal, discount, payment, or refund semantics.\n\nAcceptance criteria:\n\n- A tax-exempt customer has a zero tax amount.\n- Discounts are still calculated identically for exempt and taxable customers.\n- Taxable customers and all existing tax rules are unchanged.\n- The shared behavioral suite and focused tax tests pass.\n\nPrimary scope: customer tax status and tax calculation. Do not implement the other benchmark tasks.\n",
+    "--output-format",
+    "stream-json",
+    "--add-dir",
+    "/home/cmwen/dev/experiment/ContextBench/.contextbench/clones/04-tax-exemption-clean-run-02",
+    "--dangerously-skip-permissions",
+    "--model",
+    "gemini-3.7-flash-medium"
+  ],
+  "provider": "antigravity",
+  "sessionId": "5fd8b92e-e23e-49a5-b222-c68ae56cedd7",
+  "autoApprove": true
+}

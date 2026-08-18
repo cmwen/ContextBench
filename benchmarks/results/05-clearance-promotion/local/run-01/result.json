@@ -1,0 +1,47 @@
+{
+  "task": "05-clearance-promotion",
+  "architecture": "local",
+  "run": 1,
+  "agent": "codex",
+  "model": "gpt-5.4-mini",
+  "filesRead": null,
+  "uniqueFilesRead": null,
+  "filesModified": 4,
+  "inputTokens": 612976,
+  "cachedInputTokens": 567296,
+  "outputTokens": 14977,
+  "totalTokens": 627953,
+  "reasoningTokens": 9512,
+  "cacheWriteTokens": 0,
+  "estimatedContextTokens": null,
+  "changedCodeTokens": 508,
+  "linesAdded": 27,
+  "linesRemoved": 3,
+  "testsPassed": true,
+  "testsFailed": 0,
+  "firstAttemptSuccess": false,
+  "regressionCount": 0,
+  "durationMs": 256602,
+  "providerSessionId": "01a01486-8567-7280-959f-4d3bec049c26",
+  "rawTelemetryPaths": [
+    "benchmarks/results/05-clearance-promotion/local/run-01/raw/events.jsonl"
+  ],
+  "tokenTelemetrySource": "native-cli",
+  "totalTokensSource": "derived-from-reported-components",
+  "baselineCommit": "1095d43731f36f81e98172b27c9df45090dc0950",
+  "cliVersion": "codex-cli 0.147.0",
+  "autoApprove": true,
+  "agentExitCode": 0,
+  "testExitCode": 0,
+  "changedFiles": [
+    "architectures/local/src/orders/order.ts",
+    "architectures/local/test/orders.test.ts",
+    "contracts/src/index.ts",
+    "docs/architecture.md"
+  ],
+  "modulesModified": 4,
+  "scopeViolations": [
+    "contracts/src/index.ts",
+    "docs/architecture.md"
+  ]
+}

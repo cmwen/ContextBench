@@ -11,7 +11,8 @@
     "typecheck": "tsc --noEmit",
     "analyse": "node --experimental-strip-types analysis/analyse.ts",
     "tokens": "node --experimental-strip-types analysis/tokens.ts",
-    "record-run": "node --experimental-strip-types benchmarks/scripts/record-run.ts"
+    "record-run": "node --experimental-strip-types benchmarks/scripts/record-run.ts",
+    "benchmark:run": "node --experimental-strip-types benchmarks/scripts/run.ts"
   },
   "devDependencies": {
     "@types/node": "^22.15.30",

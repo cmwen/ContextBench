@@ -1,0 +1,17 @@
+{
+  "executable": "copilot",
+  "args": [
+    "-p",
+    "You are performing one isolated ContextBench benchmark run.\n\nImplement exactly the task specification below in architectures/local. Preserve the existing public contract and behavioral equivalence. The shared behavioral suite is canonical. Do not edit the other architecture, shared behavioral tests, benchmark scripts, result files, or task specifications. Work independently with no follow-up prompt. Run the relevant test suite before you finish.\n\nTask specification:\n# Task 02 — Maximum discount\n\nIntroduce a safety rule: the total discount applied to an order may never exceed 30% of the eligible pre-discount amount. Existing discounts must continue to work; when their combined value exceeds the cap, the final discount is capped at 30%.\n\nAcceptance criteria:\n\n- Orders with a discount total below 30% are unchanged.\n- Orders whose combined discounts exceed 30% receive exactly the 30% maximum.\n- The cap is applied before tax and does not alter payment or refund limits.\n- The shared behavioral suite and focused edge-case tests pass.\n\nPrimary scope: discount composition and order pricing. Do not implement the other benchmark tasks.\n",
+    "--session-id",
+    "77c4ce9e-6cbe-4a14-94e4-00ece3cdad6d",
+    "--output-format",
+    "json",
+    "--allow-all-tools",
+    "--model",
+    "auto"
+  ],
+  "provider": "copilot",
+  "sessionId": "77c4ce9e-6cbe-4a14-94e4-00ece3cdad6d",
+  "autoApprove": true
+}

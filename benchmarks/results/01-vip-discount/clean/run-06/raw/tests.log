@@ -1,0 +1,23 @@
+
+> contextbench@0.1.0 test /home/cmwen/dev/experiment/ContextBench/.contextbench/clones/01-vip-discount-clean-run-06
+> vitest run
+
+
+ RUN  v3.2.7 /home/cmwen/dev/experiment/ContextBench/.contextbench/clones/01-vip-discount-clean-run-06
+
+ ✓ architectures/clean/test/payment-repository.test.ts (12 tests) 8ms
+ ✓ architectures/clean/test/money-value.test.ts (38 tests) 10ms
+ ✓ architectures/local/test/orders.test.ts (30 tests) 9ms
+ ✓ architectures/clean/test/policy.test.ts (25 tests) 8ms
+ ✓ architectures/clean/test/clean.test.ts (3 tests) 4ms
+ ✓ architectures/clean/test/application-service.test.ts (15 tests) 9ms
+ ✓ architectures/local/test/checkout-refunds.test.ts (14 tests) 10ms
+ ✓ tests/behavioural/local.behavioural.test.ts (8 tests) 10ms
+ ✓ tests/behavioural/clean.behavioural.test.ts (8 tests) 10ms
+ ✓ architectures/clean/test/contract-matrix.test.ts (133 tests) 24ms
+
+ Test Files  10 passed (10)
+      Tests  286 passed (286)
+   Start at  20:42:15
+   Duration  581ms (transform 412ms, setup 0ms, collect 1.17s, tests 101ms, environment 2ms, prepare 995ms)
+

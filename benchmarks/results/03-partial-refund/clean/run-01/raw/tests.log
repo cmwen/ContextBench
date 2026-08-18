@@ -1,0 +1,62 @@
+
+> contextbench@0.1.0 test /home/cmwen/dev/experiment/ContextBench/.contextbench/clones/03-partial-refund-clean-run-01
+> vitest run
+
+
+ RUN  v3.2.7 /home/cmwen/dev/experiment/ContextBench/.contextbench/clones/03-partial-refund-clean-run-01
+
+ ✓ architectures/clean/test/money-value.test.ts (38 tests) 9ms
+ ✓ architectures/clean/test/payment-repository.test.ts (13 tests) 11ms
+ ✓ architectures/local/test/orders.test.ts (30 tests) 10ms
+ ✓ architectures/clean/test/policy.test.ts (23 tests) 8ms
+ ✓ architectures/local/test/checkout-refunds.test.ts (14 tests) 10ms
+ ✓ architectures/clean/test/clean.test.ts (3 tests) 5ms
+ ✓ tests/behavioural/local.behavioural.test.ts (8 tests) 8ms
+ ✓ architectures/clean/test/application-service.test.ts (14 tests) 9ms
+ ❯ tests/behavioural/clean.behavioural.test.ts (8 tests | 1 failed) 21ms
+   ✓ Clean / DRY architecture > calculates a standard order with no discount and default tax 2ms
+   ✓ Clean / DRY architecture > applies the existing premium and promotion discounts before tax 0ms
+   ✓ Clean / DRY architecture > supports a supplied tax rate and rounds monetary calculations to cents 0ms
+   ✓ Clean / DRY architecture > captures a calculated total and exposes an order and payment identifier 2ms
+   ✓ Clean / DRY architecture > refunds a full captured payment when the amount is omitted 1ms
+   ✓ Clean / DRY architecture > permits one partial refund within the captured payment 0ms
+   × Clean / DRY architecture > rejects refunds above the captured payment and a second baseline refund 12ms
+     → promise resolved "{ orderId: 'order-1', …(4) }" instead of rejecting
+   ✓ Clean / DRY architecture > rejects invalid orders and unknown order refunds 1ms
+ ✓ architectures/clean/test/contract-matrix.test.ts (133 tests) 24ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  tests/behavioural/clean.behavioural.test.ts > Clean / DRY architecture > rejects refunds above the captured payment and a second baseline refund
+AssertionError: promise resolved "{ orderId: 'order-1', …(4) }" instead of rejecting
+
+- Expected
++ Received
+
+- Error {
+-   "message": "rejected promise",
++ {
++   "capturedAmountCents": 2198,
++   "orderId": "order-1",
++   "paymentId": "payment-1",
++   "refundedAmountCents": 100,
++   "status": "partially_refunded",
+  }
+
+ ❯ tests/behavioural/commerce.contract.ts:142:5
+    140|     await expect(
+    141|       system.refund({ orderId: checkout.orderId, amountCents: 100 }),
+    142|     ).rejects.toThrow();
+       |     ^
+    143|   });
+    144| 
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed | 9 passed (10)
+      Tests  1 failed | 283 passed (284)
+   Start at  20:58:58
+   Duration  663ms (transform 543ms, setup 0ms, collect 1.31s, tests 115ms, environment 2ms, prepare 1.13s)
+
+ ELIFECYCLE  Test failed. See above for more details.

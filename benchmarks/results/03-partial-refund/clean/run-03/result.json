@@ -1,0 +1,51 @@
+{
+  "task": "03-partial-refund",
+  "architecture": "clean",
+  "run": 3,
+  "agent": "copilot",
+  "model": "claude-haiku-4.5",
+  "filesRead": null,
+  "uniqueFilesRead": null,
+  "filesModified": 8,
+  "inputTokens": 1222873,
+  "cachedInputTokens": 1179556,
+  "outputTokens": 20512,
+  "totalTokens": 1243385,
+  "reasoningTokens": 10663,
+  "cacheWriteTokens": null,
+  "estimatedContextTokens": null,
+  "changedCodeTokens": 2304,
+  "linesAdded": 40,
+  "linesRemoved": 28,
+  "testsPassed": false,
+  "testsFailed": null,
+  "firstAttemptSuccess": false,
+  "regressionCount": null,
+  "durationMs": null,
+  "providerSessionId": "a6fb5fde-3852-46e2-8440-cfd85c7e4eeb",
+  "rawTelemetryPaths": [
+    "benchmarks/results/03-partial-refund/clean/run-03/raw/otel.jsonl"
+  ],
+  "tokenTelemetrySource": "native-cli",
+  "totalTokensSource": "derived-from-reported-components",
+  "baselineCommit": "1095d43731f36f81e98172b27c9df45090dc0950",
+  "cliVersion": "GitHub Copilot CLI 1.0.80.\nRun 'copilot update' to check for updates.",
+  "autoApprove": true,
+  "agentExitCode": null,
+  "testExitCode": null,
+  "changedFiles": [
+    "architectures/clean/src/domain/order/order-lifecycle.ts",
+    "architectures/clean/src/services/payment-service.ts",
+    "architectures/clean/src/services/refund-service.ts",
+    "architectures/clean/test/application-service.test.ts",
+    "architectures/clean/test/clean.test.ts",
+    "architectures/clean/test/payment-repository.test.ts",
+    "architectures/local/src/payments/payment.ts",
+    "tests/behavioural/commerce.contract.ts"
+  ],
+  "modulesModified": 5,
+  "scopeViolations": [
+    "architectures/local/src/payments/payment.ts",
+    "tests/behavioural/commerce.contract.ts"
+  ]
+}

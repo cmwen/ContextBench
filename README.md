@@ -66,14 +66,21 @@ The utility reports files, characters, LOC, and estimated tokens using one docum
 
 ## Record and analyse runs
 
-Store one JSON document per agent attempt under `benchmarks/results/`, grouped however is useful (for example `benchmarks/results/01-vip-discount/clean/run-01.json`). The result schema supports observed telemetry and explicitly nullable telemetry that a harness cannot expose. Do not estimate fields labelled as measured.
+Store one JSON document per agent attempt under `benchmarks/results/`, grouped however is useful (for example `benchmarks/results/01-vip-discount/clean/run-01/result.json`). The result schema supports observed telemetry and explicitly nullable telemetry that a harness cannot expose. Do not estimate fields labelled as measured.
 
 ```bash
-pnpm record-run benchmarks/results/01-vip-discount/clean/run-01.json
+pnpm record-run benchmarks/results/01-vip-discount/clean/run-01/result.json
 pnpm analyse
 ```
 
-`record-run` validates a manually collected result; pass a second path to write a normalized copy. `pnpm analyse` preserves the individual results and compares Clean with Local using averages, medians, standard deviations, success rate, and context amplification where values are available.
+For native Codex CLI, GitHub Copilot CLI, Grok CLI, or Antigravity CLI collection, first inspect the no-cost dry run, then explicitly execute in a fresh worktree:
+
+```bash
+pnpm benchmark:run --provider codex --task benchmarks/tasks/01-vip-discount.md --architecture clean --run 1 --model gpt-5.4
+pnpm benchmark:run --provider codex --task benchmarks/tasks/01-vip-discount.md --architecture clean --run 1 --model gpt-5.4 --execute --auto-approve
+```
+
+The runner writes raw native telemetry and a `result.json`; it intentionally does not use CodeBurn or estimate provider token fields. `record-run` validates a manually collected result; pass a second path to write a normalized copy. `pnpm analyse` preserves the individual results and compares Clean with Local using averages, medians, standard deviations, success rate, and context amplification where values are available. See [native CLI telemetry](docs/cli-telemetry.md) for each provider's capture mechanism, permission implications, and comparability rules.
 
 An eventual automated runner can implement the adapter in `analysis/schema.ts` to attach Codex CLI, Claude Code, Copilot CLI, OpenCode, or another harness. The MVP deliberately does not couple result storage or analysis to one agent.
 

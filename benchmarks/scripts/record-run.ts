@@ -45,12 +45,11 @@ if (!isRecord(value)) {
 const requiredStrings = ["task", "agent", "model"] as const;
 const requiredCounters = [
   "run",
+] as const;
+const nullableCounters = [
   "filesRead",
   "uniqueFilesRead",
   "filesModified",
-  "regressionCount",
-] as const;
-const nullableCounters = [
   "inputTokens",
   "cachedInputTokens",
   "outputTokens",
@@ -60,16 +59,19 @@ const nullableCounters = [
   "linesAdded",
   "linesRemoved",
   "durationMs",
+  "regressionCount",
 ] as const;
+const optionalNullableCounters = ["reasoningTokens", "cacheWriteTokens"] as const;
 
 const errors: string[] = [];
 for (const key of requiredStrings) if (typeof value[key] !== "string" || !value[key]) errors.push(`${key} must be a non-empty string`);
 if (value.architecture !== "clean" && value.architecture !== "local") errors.push("architecture must be clean or local");
 for (const key of requiredCounters) if (!isNonNegativeNumber(value[key])) errors.push(`${key} must be a non-negative number`);
 for (const key of nullableCounters) if (!isNullableNumber(value[key])) errors.push(`${key} must be a non-negative number or null`);
+for (const key of optionalNullableCounters) if (value[key] !== undefined && !isNullableNumber(value[key])) errors.push(`${key} must be a non-negative number or null when supplied`);
 if (typeof value.testsPassed !== "boolean") errors.push("testsPassed must be boolean");
 if (typeof value.firstAttemptSuccess !== "boolean") errors.push("firstAttemptSuccess must be boolean");
-if (value.testsFailed !== undefined && !isNonNegativeNumber(value.testsFailed)) errors.push("testsFailed must be a non-negative number when supplied");
+if (value.testsFailed !== undefined && !isNullableNumber(value.testsFailed)) errors.push("testsFailed must be a non-negative number or null when supplied");
 
 if (errors.length) {
   console.error(`Invalid benchmark result:\n- ${errors.join("\n- ")}`);

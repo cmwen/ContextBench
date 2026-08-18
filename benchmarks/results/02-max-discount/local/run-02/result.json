@@ -1,0 +1,43 @@
+{
+  "task": "02-max-discount",
+  "architecture": "local",
+  "run": 2,
+  "agent": "antigravity",
+  "model": "gemini-3.7-flash-medium",
+  "filesRead": null,
+  "uniqueFilesRead": null,
+  "filesModified": 2,
+  "inputTokens": 199508,
+  "cachedInputTokens": 832441,
+  "outputTokens": 12079,
+  "totalTokens": 211587,
+  "reasoningTokens": 7681,
+  "cacheWriteTokens": null,
+  "estimatedContextTokens": null,
+  "changedCodeTokens": 410,
+  "linesAdded": 37,
+  "linesRemoved": 2,
+  "testsPassed": true,
+  "testsFailed": 0,
+  "firstAttemptSuccess": true,
+  "regressionCount": 0,
+  "durationMs": 93998,
+  "providerSessionId": "3fc6819a-3606-477f-b6ac-88804bf61ea1",
+  "rawTelemetryPaths": [
+    "benchmarks/results/02-max-discount/local/run-02/raw/command.json",
+    "benchmarks/results/02-max-discount/local/run-02/raw/events.jsonl"
+  ],
+  "tokenTelemetrySource": "native-cli",
+  "totalTokensSource": "reported",
+  "baselineCommit": "1095d43731f36f81e98172b27c9df45090dc0950",
+  "cliVersion": "1.1.14",
+  "autoApprove": true,
+  "agentExitCode": 0,
+  "testExitCode": 0,
+  "changedFiles": [
+    "architectures/local/src/orders/order.ts",
+    "architectures/local/test/orders.test.ts"
+  ],
+  "modulesModified": 2,
+  "scopeViolations": []
+}

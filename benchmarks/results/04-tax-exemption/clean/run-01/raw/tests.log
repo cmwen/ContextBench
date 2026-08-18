@@ -1,0 +1,23 @@
+
+> contextbench@0.1.0 test /home/cmwen/dev/experiment/ContextBench/.contextbench/clones/04-tax-exemption-clean-run-01
+> vitest run
+
+
+ RUN  v3.2.7 /home/cmwen/dev/experiment/ContextBench/.contextbench/clones/04-tax-exemption-clean-run-01
+
+ ✓ architectures/clean/test/payment-repository.test.ts (12 tests) 8ms
+ ✓ architectures/clean/test/money-value.test.ts (38 tests) 7ms
+ ✓ architectures/local/test/orders.test.ts (30 tests) 11ms
+ ✓ architectures/local/test/checkout-refunds.test.ts (14 tests) 12ms
+ ✓ architectures/clean/test/policy.test.ts (25 tests) 9ms
+ ✓ architectures/clean/test/clean.test.ts (3 tests) 9ms
+ ✓ tests/behavioural/local.behavioural.test.ts (8 tests) 10ms
+ ✓ architectures/clean/test/application-service.test.ts (13 tests) 11ms
+ ✓ tests/behavioural/clean.behavioural.test.ts (8 tests) 11ms
+ ✓ architectures/clean/test/contract-matrix.test.ts (134 tests) 31ms
+
+ Test Files  10 passed (10)
+      Tests  285 passed (285)
+   Start at  20:55:52
+   Duration  714ms (transform 503ms, setup 0ms, collect 1.35s, tests 117ms, environment 2ms, prepare 1.23s)
+

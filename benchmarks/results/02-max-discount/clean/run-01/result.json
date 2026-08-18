@@ -1,0 +1,43 @@
+{
+  "task": "02-max-discount",
+  "architecture": "clean",
+  "run": 1,
+  "agent": "codex",
+  "model": "gpt-5.4-mini",
+  "filesRead": null,
+  "uniqueFilesRead": null,
+  "filesModified": 3,
+  "inputTokens": 664726,
+  "cachedInputTokens": 622848,
+  "outputTokens": 9934,
+  "totalTokens": 674660,
+  "reasoningTokens": 4428,
+  "cacheWriteTokens": 0,
+  "estimatedContextTokens": null,
+  "changedCodeTokens": 315,
+  "linesAdded": 12,
+  "linesRemoved": 4,
+  "testsPassed": true,
+  "testsFailed": 0,
+  "firstAttemptSuccess": true,
+  "regressionCount": 0,
+  "durationMs": 199936,
+  "providerSessionId": "01a0147d-8226-77a1-927b-708398d698dd",
+  "rawTelemetryPaths": [
+    "benchmarks/results/02-max-discount/clean/run-01/raw/events.jsonl"
+  ],
+  "tokenTelemetrySource": "native-cli",
+  "totalTokensSource": "derived-from-reported-components",
+  "baselineCommit": "1095d43731f36f81e98172b27c9df45090dc0950",
+  "cliVersion": "codex-cli 0.147.0",
+  "autoApprove": true,
+  "agentExitCode": 0,
+  "testExitCode": 0,
+  "changedFiles": [
+    "architectures/clean/src/policies/discount-policy.ts",
+    "architectures/clean/src/services/pricing-service.ts",
+    "architectures/clean/test/application-service.test.ts"
+  ],
+  "modulesModified": 3,
+  "scopeViolations": []
+}

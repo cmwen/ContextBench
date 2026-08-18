@@ -1,0 +1,48 @@
+{
+  "task": "05-clearance-promotion",
+  "architecture": "clean",
+  "run": 1,
+  "agent": "codex",
+  "model": "gpt-5.4-mini",
+  "filesRead": null,
+  "uniqueFilesRead": null,
+  "filesModified": 6,
+  "inputTokens": 662904,
+  "cachedInputTokens": 624896,
+  "outputTokens": 15175,
+  "totalTokens": 678079,
+  "reasoningTokens": 9616,
+  "cacheWriteTokens": 0,
+  "estimatedContextTokens": null,
+  "changedCodeTokens": 759,
+  "linesAdded": 56,
+  "linesRemoved": 4,
+  "testsPassed": true,
+  "testsFailed": 0,
+  "firstAttemptSuccess": false,
+  "regressionCount": 0,
+  "durationMs": 487870,
+  "providerSessionId": "01a01486-849b-72d0-92d7-ad238b5b088c",
+  "rawTelemetryPaths": [
+    "benchmarks/results/05-clearance-promotion/clean/run-01/raw/events.jsonl"
+  ],
+  "tokenTelemetrySource": "native-cli",
+  "totalTokensSource": "derived-from-reported-components",
+  "baselineCommit": "1095d43731f36f81e98172b27c9df45090dc0950",
+  "cliVersion": "codex-cli 0.147.0",
+  "autoApprove": true,
+  "agentExitCode": 0,
+  "testExitCode": 0,
+  "changedFiles": [
+    "architectures/clean/src/domain/product/product-policy.ts",
+    "architectures/clean/src/domain/product/product.ts",
+    "architectures/clean/src/policies/discount-policy.ts",
+    "architectures/clean/test/clean.test.ts",
+    "architectures/clean/test/policy.test.ts",
+    "contracts/src/index.ts"
+  ],
+  "modulesModified": 4,
+  "scopeViolations": [
+    "contracts/src/index.ts"
+  ]
+}

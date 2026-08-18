@@ -1,0 +1,43 @@
+{
+  "task": "01-vip-discount",
+  "architecture": "local",
+  "run": 12,
+  "agent": "copilot",
+  "model": "gpt-5-mini",
+  "filesRead": null,
+  "uniqueFilesRead": null,
+  "filesModified": 3,
+  "inputTokens": 385549,
+  "cachedInputTokens": 370048,
+  "outputTokens": 5008,
+  "totalTokens": 390557,
+  "reasoningTokens": 2432,
+  "cacheWriteTokens": null,
+  "estimatedContextTokens": null,
+  "changedCodeTokens": 515,
+  "linesAdded": 10,
+  "linesRemoved": 5,
+  "testsPassed": true,
+  "testsFailed": 0,
+  "firstAttemptSuccess": true,
+  "regressionCount": 0,
+  "durationMs": 107568,
+  "providerSessionId": "445e1458-f8e4-4cf5-8a71-2276698cdb00",
+  "rawTelemetryPaths": [
+    "benchmarks/results/01-vip-discount/local/run-12/raw/otel.jsonl"
+  ],
+  "tokenTelemetrySource": "native-cli",
+  "totalTokensSource": "derived-from-reported-components",
+  "baselineCommit": "1095d43731f36f81e98172b27c9df45090dc0950",
+  "cliVersion": "GitHub Copilot CLI 1.0.80.\nRun 'copilot update' to check for updates.",
+  "autoApprove": true,
+  "agentExitCode": 0,
+  "testExitCode": 0,
+  "changedFiles": [
+    "architectures/local/src/customers/customer.ts",
+    "architectures/local/src/orders/order.validation.ts",
+    "architectures/local/test/orders.test.ts"
+  ],
+  "modulesModified": 3,
+  "scopeViolations": []
+}

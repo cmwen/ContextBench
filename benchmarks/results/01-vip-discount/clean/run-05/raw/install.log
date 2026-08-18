@@ -1,0 +1,21 @@
+Scope: all 4 workspace projects
+Lockfile is up to date, resolution step is skipped
+Progress: resolved 1, reused 0, downloaded 0, added 0
+Packages: +56
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Progress: resolved 56, reused 56, downloaded 0, added 56, done
+
+devDependencies:
++ @types/node 22.20.1
++ typescript 5.9.3
++ vitest 3.2.7
+
+╭ Warning ─────────────────────────────────────────────────────────────────────╮
+│                                                                              │
+│   Ignored build scripts: esbuild.                                            │
+│   Run "pnpm approve-builds" to pick which dependencies should be allowed     │
+│   to run scripts.                                                            │
+│                                                                              │
+╰──────────────────────────────────────────────────────────────────────────────╯
+
+Done in 741ms using pnpm v10.12.4

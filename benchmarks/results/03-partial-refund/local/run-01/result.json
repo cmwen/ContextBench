@@ -1,0 +1,45 @@
+{
+  "task": "03-partial-refund",
+  "architecture": "local",
+  "run": 1,
+  "agent": "codex",
+  "model": "gpt-5.4-mini",
+  "filesRead": null,
+  "uniqueFilesRead": null,
+  "filesModified": 3,
+  "inputTokens": 495170,
+  "cachedInputTokens": 460672,
+  "outputTokens": 10475,
+  "totalTokens": 505645,
+  "reasoningTokens": 5850,
+  "cacheWriteTokens": 0,
+  "estimatedContextTokens": null,
+  "changedCodeTokens": 888,
+  "linesAdded": 20,
+  "linesRemoved": 11,
+  "testsPassed": false,
+  "testsFailed": null,
+  "firstAttemptSuccess": false,
+  "regressionCount": null,
+  "durationMs": 187310,
+  "providerSessionId": "01a01481-125f-7371-a239-0d57bd3b966e",
+  "rawTelemetryPaths": [
+    "benchmarks/results/03-partial-refund/local/run-01/raw/events.jsonl"
+  ],
+  "tokenTelemetrySource": "native-cli",
+  "totalTokensSource": "derived-from-reported-components",
+  "baselineCommit": "1095d43731f36f81e98172b27c9df45090dc0950",
+  "cliVersion": "codex-cli 0.147.0",
+  "autoApprove": true,
+  "agentExitCode": 0,
+  "testExitCode": 1,
+  "changedFiles": [
+    "architectures/local/src/payments/payment.ts",
+    "architectures/local/test/checkout-refunds.test.ts",
+    "docs/architecture.md"
+  ],
+  "modulesModified": 3,
+  "scopeViolations": [
+    "docs/architecture.md"
+  ]
+}

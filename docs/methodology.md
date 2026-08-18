@@ -10,7 +10,7 @@ Benchmark task markdown is a specification only. Baseline code must not contain 
 
 ## Measurements
 
-Record raw observations in one JSON file under `benchmarks/results/` using the contracts in `analysis/schema.ts`. Provider telemetry is preferred; use `null` where unavailable. If telemetry is unavailable, estimate context from the source files actually inspected and label it `estimatedContextTokens`.
+Record raw observations in one JSON file under `benchmarks/results/` using the contracts in `analysis/schema.ts`. Provider telemetry is preferred; use `null` where unavailable. If telemetry is unavailable, estimate context from the source files actually inspected and label it `estimatedContextTokens`. The native collector and its provider-specific assumptions are documented in [CLI telemetry](cli-telemetry.md).
 
 - `filesRead` and `uniqueFilesRead`: all read events and their unique paths.
 - `filesModified`: files changed by the agent.
@@ -23,7 +23,7 @@ Derived values include context amplification (`context tokens / changed code tok
 
 ## Run recording
 
-The core runner is intentionally agent-neutral. A provider adapter may populate `AgentRunResult` with file events and telemetry, then combine it with task outcome fields through `fromAgentRun`. Manual imports can write the same JSON shape when an agent does not expose events. Never fabricate token telemetry.
+The core runner is intentionally agent-neutral. A provider adapter may populate `AgentRunResult` with file events and telemetry, then combine it with task outcome fields through `fromAgentRun`. Manual imports can write the same JSON shape when an agent does not expose events. Never fabricate token telemetry. The bundled `pnpm benchmark:run` adapters collect only native Codex, Copilot, Grok, and Antigravity CLI telemetry; they do not involve CodeBurn.
 
 Aggregate stored results with `pnpm analyse`; pass an alternate results directory as its first argument when needed. Use `pnpm tokens architectures/clean/src` and the equivalent local command for source-size snapshots. The token utility uses the dependency-free character-4 heuristic consistently; it reports files, characters, LOC, and estimated tokens.
 

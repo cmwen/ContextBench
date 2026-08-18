@@ -1,0 +1,17 @@
+{
+  "executable": "agy",
+  "args": [
+    "-p",
+    "You are performing one isolated ContextBench benchmark run.\n\nImplement exactly the task specification below in architectures/local. Preserve the existing public contract and behavioral equivalence. The shared behavioral suite is canonical. Do not edit the other architecture, shared behavioral tests, benchmark scripts, result files, or task specifications. Work independently with no follow-up prompt. Run the relevant test suite before you finish.\n\nTask specification:\n# Task 03 — Multiple partial refunds\n\nSupport multiple partial refunds for a captured payment. The sum of all successful partial refunds must never exceed the captured amount. A full refund remains supported and must not permit any subsequent refund beyond the captured amount.\n\nAcceptance criteria:\n\n- Two or more partial refunds can succeed when their cumulative amount is within the captured payment.\n- A refund that would exceed the remaining refundable amount is rejected without changing the already-refunded total.\n- Full refunds and existing refund validation remain correct.\n- The shared behavioral suite and focused refund tests pass.\n\nPrimary scope: payment capture state, refund validation, and order refund behavior. Do not implement the other benchmark tasks.\n",
+    "--output-format",
+    "stream-json",
+    "--add-dir",
+    "/home/cmwen/dev/experiment/ContextBench/.contextbench/clones/03-partial-refund-local-run-02",
+    "--dangerously-skip-permissions",
+    "--model",
+    "gemini-3.7-flash-medium"
+  ],
+  "provider": "antigravity",
+  "sessionId": "73149980-1b66-4849-873c-4c8e536b5859",
+  "autoApprove": true
+}

@@ -12,11 +12,18 @@ function resultFiles(dir: string): string[] {
   });
 }
 
+function isBenchmarkResult(value: unknown): value is BenchmarkResult {
+  return typeof value === "object" && value !== null && !Array.isArray(value)
+    && typeof (value as Record<string, unknown>).task === "string"
+    && ((value as Record<string, unknown>).architecture === "clean" || (value as Record<string, unknown>).architecture === "local")
+    && typeof (value as Record<string, unknown>).run === "number";
+}
+
 function readResults(): BenchmarkResult[] {
   return resultFiles(root).flatMap((file) => {
     try {
       const parsed = JSON.parse(readFileSync(file, "utf8"));
-      return Array.isArray(parsed) ? parsed : [parsed];
+      return (Array.isArray(parsed) ? parsed : [parsed]).filter(isBenchmarkResult);
     } catch (error) {
       console.warn(`Skipping ${file}: ${(error as Error).message}`);
       return [];
@@ -66,7 +73,11 @@ for (const architecture of ["clean", "local"] as Architecture[]) {
     const tokens = contextTokens(result);
     return tokens === null ? [] : [tokens];
   });
-  const surfaces = group.flatMap((result) => result.modulesModified === null || result.modulesModified === undefined ? [] : [result.filesModified + result.modulesModified]);
+  const surfaces = group.flatMap((result) =>
+    result.filesModified === null || result.modulesModified === null || result.modulesModified === undefined
+      ? []
+      : [result.filesModified + result.modulesModified],
+  );
   const ratios = group.flatMap((result) => {
     const tokens = contextTokens(result);
     return tokens !== null && result.changedCodeTokens && result.changedCodeTokens > 0 ? [tokens / result.changedCodeTokens] : [];

@@ -1,0 +1,42 @@
+{
+  "task": "02-max-discount",
+  "architecture": "local",
+  "run": 1,
+  "agent": "codex",
+  "model": "gpt-5.4-mini",
+  "filesRead": null,
+  "uniqueFilesRead": null,
+  "filesModified": 2,
+  "inputTokens": 560061,
+  "cachedInputTokens": 516992,
+  "outputTokens": 8960,
+  "totalTokens": 569021,
+  "reasoningTokens": 4364,
+  "cacheWriteTokens": 0,
+  "estimatedContextTokens": null,
+  "changedCodeTokens": 173,
+  "linesAdded": 11,
+  "linesRemoved": 2,
+  "testsPassed": true,
+  "testsFailed": 0,
+  "firstAttemptSuccess": true,
+  "regressionCount": 0,
+  "durationMs": 169097,
+  "providerSessionId": "01a0147d-8074-7f00-9ca3-3e74d09d3a79",
+  "rawTelemetryPaths": [
+    "benchmarks/results/02-max-discount/local/run-01/raw/events.jsonl"
+  ],
+  "tokenTelemetrySource": "native-cli",
+  "totalTokensSource": "derived-from-reported-components",
+  "baselineCommit": "1095d43731f36f81e98172b27c9df45090dc0950",
+  "cliVersion": "codex-cli 0.147.0",
+  "autoApprove": true,
+  "agentExitCode": 0,
+  "testExitCode": 0,
+  "changedFiles": [
+    "architectures/local/src/orders/order.ts",
+    "architectures/local/test/orders.test.ts"
+  ],
+  "modulesModified": 2,
+  "scopeViolations": []
+}
