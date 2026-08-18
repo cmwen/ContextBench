@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "noEmit": true,
+    "paths": {
+      "@contextbench/contracts": ["./contracts/src/index.ts"],
+      "@contextbench/clean": ["./architectures/clean/src/index.ts"],
+      "@contextbench/local": ["./architectures/local/src/index.ts"]
+    }
+  },
+  "include": ["architectures/**/*.ts", "contracts/**/*.ts", "tests/**/*.ts", "analysis/**/*.ts", "benchmarks/**/*.ts"]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "contextbench",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "An experiment measuring how architecture affects AI coding-agent context and reliability.",
+  "packageManager": "pnpm@10.12.4",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "analyse": "node --experimental-strip-types analysis/analyse.ts",
+    "tokens": "node --experimental-strip-types analysis/tokens.ts",
+    "record-run": "node --experimental-strip-types benchmarks/scripts/record-run.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.30",
+    "typescript": "^5.8.3",
+    "vitest": "^3.2.4"
+  }
+}

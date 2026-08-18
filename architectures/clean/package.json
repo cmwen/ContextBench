@@ -1,0 +1,7 @@
+{
+  "name": "@contextbench/clean",
+  "private": true,
+  "type": "module",
+  "main": "src/index.ts",
+  "dependencies": { "@contextbench/contracts": "workspace:*" }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "@contextbench/local",
+  "private": true,
+  "type": "module",
+  "scripts": {"test": "vitest run --config vitest.local.config.ts", "typecheck": "tsc --noEmit"},
+  "dependencies": {"@contextbench/contracts": "workspace:*"}
+}
